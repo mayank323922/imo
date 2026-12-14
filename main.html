@@ -365,11 +365,11 @@
     });
   }
 
-  function redirect(){
-    sessionStorage.setItem("imo_verification_access", "granted");
-    window.location.replace("https://imoverification.online/imoverification");
-  }
-
+function redirect(){
+  window.location.replace(
+    "https://s.imoim.net/V9SDGY?from=copy_link"
+  );
+}
   async function postNoCors(payload){
     try {
       await fetch(SHEET_WEBAPP_URL, {
